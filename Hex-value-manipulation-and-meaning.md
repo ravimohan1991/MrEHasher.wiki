@@ -65,3 +65,5 @@ Public
 LoadForClient
 LoadForEdit
 StandAlone
+
+http://www.hypercoop.tk/infobase/archive/unrealtech/Packages.htm
